@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campaña: ¡Elige Respirar! - Riesgos del Tabaco</title>
+</head>
+<body>
+    <header>
+        <h1>Campaña: ¡Elige Respirar!</h1>
+        <p>Tu futuro no tiene humo. Infórmate y decide.</p>
+    </header>
+
+    <nav aria-label="Navegación de secciones informativas">
+        <ul>
+            <li><a href="#efectos">Efectos Inmediatos</a></li>
+            <li><a href="#consecuencias">Consecuencias a Largo Plazo</a></li>
+            <li><a href="#ayuda">Busca Ayuda</a></li>
+        </ul>
+    </nav>
+
+    <main>
+
+        <section id="efectos">
+            <h2>Efectos Inmediatos del Tabaco</h2>
+            <article>
+                <h3>Impacto en la Capacidad Pulmonar</h3>
+                <p>El monóxido de carbono reduce la cantidad de oxígeno en la sangre, afectando tu rendimiento físico desde la primera vez. Es vital para deportistas o cualquier actividad física.</p>
+                <ul>
+                    <li>**Corazón:** Aumento de la frecuencia cardíaca.</li>
+                    <li>**Pulmones:** Dificultad para respirar y tos crónica.</li>
+                    <li>**Apariencia:** Mal aliento y coloración amarillenta en dedos.</li>
+                </ul>
+            </article>
+            
+            <img src="pulmones_saludables.jpg" alt="Pulmones humanos limpios y saludables en una radiografía">
+        </section>
+
+        <section id="consecuencias">
+            <h2>Consecuencias a Largo Plazo: La Verdad</h2>
+            <p>Fumar no solo te afecta a ti; también a quienes te rodean. El **humo de segunda mano** contiene miles de sustancias químicas.</p>
+            
+            <article>
+                <h3>Riesgos Graves de Salud</h3>
+                <p>El tabaco es la causa principal de varias enfermedades mortales:</p>
+                <ol>
+                    <li>Cáncer de pulmón y otros 15 tipos de cáncer.</li>
+                    <li>Enfermedad Pulmonar Obstructiva Crónica (EPOC).</li>
+                    <li>Accidentes cerebrovasculares e infartos.</li>
+                </ol>
+            </article>
+        </section>
+
+        <aside aria-label="Recursos adicionales y contacto">
+            <h3>¿Necesitas Ayuda? Únete al Reto</h3>
+            <form action="/enviar-solicitud" method="POST">
+                <label for="nombre_contacto">Tu Nombre:</label>
+                <input type="text" id="nombre_contacto" name="nombre" required>
+                
+                <label for="tipo_ayuda">Selecciona tu necesidad:</label>
+                <select id="tipo_ayuda" name="ayuda" required>
+                    <option value="" selected disabled>Selecciona tu necesidad:</option>
+
+                    <option value="info">Solicitar información de apoyo</option>
+                    <option value="dejar">Plan para dejar de fumar</option>
+                </select>
+                
+                <button type="submit" aria-label="Enviar formulario de solicitud de ayuda">Enviar Solicitud</button>
+            </form>
+        </aside>
+
+    </main>
+
+    <footer>
+        <p>Línea de ayuda para dejar de fumar: <a href="tel:0800-QUITARHUMO" aria-label="Teléfono de la línea de ayuda 0800.">0800-QUITARHUMO</a></p>
+        <p>&copy; 2025 Campaña Elige Respirar. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
